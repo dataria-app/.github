@@ -10,5 +10,6 @@ Um app em construção para praticar engenharia de dados em português: lições
 | | |
 |:--|:--|
 | [**dataria-projeto-1**](https://github.com/dataria-app/dataria-projeto-1) | Os juros ganham da inflação? Um pipeline em Python e DuckDB com dados do Banco Central |
+| [**dataria-projeto-2**](https://github.com/dataria-app/dataria-projeto-2) | Um data warehouse dos ônibus de Belo Horizonte: modelo estrela em Python e DuckDB com dados abertos da Prefeitura |
 
-`SQL` `Python` `DuckDB` `Git`
+`SQL` `Python` `DuckDB` `Git` `Modelagem dimensional`
